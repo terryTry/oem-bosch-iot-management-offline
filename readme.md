@@ -6,7 +6,7 @@
 
 ## 安装指南
 
-请在右侧 [Releases](https://github.com/terryTry/oem-bosch-iot-management-offline.git/releases) 页面下载最新版本的安装包。
+请在右侧 [Releases](https://github.com/terryTry/oem-bosch-iot-management-offline/releases) 页面下载最新版本的安装包。
 
 *   **Windows**: 下载 `.exe` 文件安装。
 *   **macOS**: 下载 `.dmg` 文件安装。
